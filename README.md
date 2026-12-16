@@ -1,5 +1,11 @@
 # Summer2025 Project Setup and Run Instructions
 
+## Poster
+
+<p align="center">
+  <img src="assets/poster.png" alt="Summer2025 Project Poster" width="800">
+</p>
+
 ## Backend Setup
 
 1. Navigate to the backend directory:
